@@ -1,0 +1,109 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+main{
+     height: 100%;
+      width: 100%;
+      background-color:#D5FF40;
+}
+nav{
+    padding:30px 60px;
+    margin-right:10px ;
+    height: 100px;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.part2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 60px;
+    font-size: 25px;
+    
+}
+.part2 a {
+    text-decoration: none;
+   /* optional */ color:inherit;
+}
+section{
+ 
+  padding: 30px 60px;
+}
+ section .hero-text1{
+    
+     line-height: 128px;
+    
+    display:flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.hero-text1 h1{
+    font-size: 180px;
+    font-weight: 400%;
+}
+.hero-text1 .video{
+    height: 100px;
+    width: 300px;
+    
+    background-image: url("https://images.unsplash.com/photo-1654367339087-2f384d47a6e4?q=80&w=2028&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    background-position: center;
+    background-color: black;
+    border-radius:50px;
+}
+.play{
+   
+  display: flex;
+   align-items: center;
+   justify-content: center;
+    
+    height:100px;
+    width: 80px;
+    border-radius: 100%;
+    background-color: black;
+    border: 2px solid white;
+}
+.play i{
+   
+   font-size: large;
+
+   color:#D5FF40;
+}
+ section .hero-text2{
+    
+     line-height: 128px;
+    
+    display:flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.hero-text2 h1{
+    padding-top: 10px;
+    font-size: 180px;
+    font-weight: 400%;
+} 
+.hero-text2 p{
+    font-size:20px;
+    font-weight: 20px;
+}
+.img2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+img{
+    margin-top: 100px;
+    height: 800px;
+    width: 1000px;
+    border-radius: 50px 50px 0 0;
+}
